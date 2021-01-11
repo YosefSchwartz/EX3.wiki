@@ -15,7 +15,7 @@ Each graph contain two dictionaries, and three variables.
 Every pair contain the unique key for key, and the node object for value.  
 **Dictionary edges** - represent all edges in graph divide to "in-edge" and "out-edge" for each node, each edge (no matter in or out) represnt by pair (key, weight).  
   
-> NOTE: If it "in-edge" the key of inner dictionary is the source, else, if its "out-edge" the key is the destination.  
+> NOTE: If this "in-edge" the key of inner dictionary is the source, else, if its "out-edge" the key is the destination.  
   
 Every pair contain unikey key of node for key, and list of tow dictionaries for value, that the first element in the list is dictionary that contain all "in-edge", and the second for the "out-edge".  
 **nodeSize** - represnet the size of nodes in this graph.  
@@ -38,7 +38,7 @@ This algorithms use Dijkstra's algorithm.
 This algorithm use iterative DFS algorithm.  
 You can read more about Strongly Connected Components here: https://en.wikipedia.org/wiki/Strongly_connected_component  
 8. **DFS** - Get source node and return list of all "black nodes" by order.  
-> In DFS algorithms, Every node had three state of color, white - not expose yet, gray - exposed, in procces, black - finish his procces.  
+> In DFS algorithms, Every node had three state of color, white - not expose yet. gray - in procces. black - finish his procces.  
 9. **DFS_Opp** - Very similar to DFS function, just pass on the graph in opposite view, all in-edge becomes out-edge, and vice versa.  
 10. **connected_components** - return list of lists, each inner list represent Strongly Connected Component (SCC).  
 11. **plot_graph** - Void function, plot the graph on the screen.  
