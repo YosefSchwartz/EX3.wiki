@@ -42,5 +42,5 @@ You can read more about Strongly Connected Components here: https://en.wikipedia
 9. **DFS_Opp** - Very similar to DFS function, just pass on the graph in opposite view, all in-edge becomes out-edge, and vice versa.  
 10. **connected_components** - return list of lists, each inner list represent Strongly Connected Component (SCC).  
 11. **plot_graph** - Void function, plot the graph on the screen.  
-Use matplotlib.pyplot.  
+Use matplotlib.pyplot librariy. 
 Draw the graph on the screen, use the position to locate the nodes, if none the function take randominal location on the limits.
