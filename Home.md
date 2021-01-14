@@ -50,5 +50,49 @@ we have made compares on the running time of the algorithms in our project:
 
 
 
+### Shortest_path  
 
+|     Graph       |    java     |   Python   |   NetworkX   |
+|     :---:       |    :---:    |    :---:   |     :---:    |
+|G_10_80_1	  |   0.001	|0.0002	     |5.20E-05|
+|G_100_800	  |   0.008	|0.001	     |0.0003|
+|G_1000_8000_1	  |   0.036	|0.026	     |0.005|
+|G_10000_80000_1  |	0.161	|0.37  	     |0.1|
+|G_20000_160000_1 |	0.233	|0.78	     |0.17|
+|G_30000_240000_1 |	0.249	|1.42	     |0.46|
+
+<img src="https://user-images.githubusercontent.com/74586829/104567689-bdb79280-5657-11eb-9498-c58f5dfb7f14.png" width="700" height="300">  
+
+
+
+
+### connected_components
+
+|     Graph       |    java     |   Python   |   NetworkX   |
+|     :---:       |    :---:    |    :---:   |     :---:    |
+|G_10_80_1	  |   0.002	|0.0001	     |  5.19e-06|
+|G_100_800	  |   0.009	|0.001	     |4.40e-06 |
+|G_1000_8000_1	  |   0.081	|0.017	     |8.10e-06 |
+|G_10000_80000_1  |	0.0782	|0.2  	     |1.22e-05 |
+|G_20000_160000_1 |	1.83	|0.58	     |1.01e-05 |
+|G_30000_240000_1 |	5.817	|0.87	     |1.03e-05 |
+
+<img src="https://user-images.githubusercontent.com/74586829/104567754-d9229d80-5657-11eb-9a3a-946112b405f4.png" width="700" height="300">  
+
+
+
+
+### connected_component
+
+|     Graph       |    java     |   Python   |
+|     :---:       |    :---:    |    :---:   |
+|G_10_80_1	  |   0.007	| 0.0001     |
+|G_100_800	  |   0.005	|0.001	     |
+|G_1000_8000_1	  |   0.057	|0.014	     |
+|G_10000_80000_1  |	0.711	|0.23  	     |
+|G_20000_160000_1 |	2.322	|0.63	     |
+|G_30000_240000_1 |	8.053	|0.84	     |
+
+
+<img src="https://user-images.githubusercontent.com/74586829/104567877-fce5e380-5657-11eb-94cd-a5b5cdecbbec.png" width="700" height="300">  
 
