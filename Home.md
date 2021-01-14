@@ -46,7 +46,7 @@ Use matplotlib.pyplot library.
 Draw the graph on the screen, use the position to locate the nodes, if none the function chooses a random location.
 
 ## python VS java VS NetworkX: 
-we have made compares on the running time of the algorithms in our project:  
+we have made compares of the running time of the algorithms in our project:  
 
 
 
