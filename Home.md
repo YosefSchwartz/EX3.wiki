@@ -47,7 +47,7 @@ Draw the graph on the screen, use the position to locate the nodes, if none the 
 
 ## python VS java VS NetworkX: 
 we have made compares of the running time of the algorithms in our project:  
-
+(The comparison was made on a computer Lenovo Yoga - intel Core i5, 8GB RAM).
 
 
 ### Shortest_path  
@@ -95,4 +95,5 @@ we have made compares of the running time of the algorithms in our project:
 
 
 <img src="https://user-images.githubusercontent.com/74586829/104567877-fce5e380-5657-11eb-94cd-a5b5cdecbbec.png" width="700" height="300">  
+
 
